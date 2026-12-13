@@ -1,0 +1,744 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asadero del Valle — Tacos, Cortes y Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5bf63ea053b0fee0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ember-red': '#B91C1C',
+        'on-ember-red': '#FFFFFF',
+        'fire-orange': '#E86A17',
+        'on-fire-orange': '#14110F',
+        'delivery-gold': '#EAB308',
+        'on-delivery-gold': '#1A1600',
+        'whatsapp-green': '#2E8B3D',
+        'on-whatsapp-green': '#0D0D0D',
+        'wood-plank': '#7A6450',
+        'on-wood-plank': '#FFFFFF',
+        'light-primary': '#B91C1C',
+        'light-on-primary': '#FFFFFF',
+        'light-surface': '#FCFCFD',
+        'light-on-surface': '#1A1C1D',
+        'dark-primary': '#DD3831',
+        'dark-on-primary': '#060606',
+        'dark-primary-container': '#690005',
+        'dark-on-primary-container': '#FFDAD6',
+        'dark-secondary': '#FF8D4D',
+        'dark-on-secondary': '#341100',
+        'dark-tertiary': '#F7BE1D',
+        'dark-on-tertiary': '#251A00',
+        'dark-surface': '#141617',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#222426',
+        'dark-surface-container-high': '#2F3132',
+        'dark-on-surface': '#F1F1F1',
+        'dark-on-surface-variant': '#C6C6C7',
+        'dark-outline': '#767778',
+        'dark-outline-variant': '#454748',
+        'dark-error': '#FF5449',
+        'dark-on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alfa Slab One"', 'sans-serif'],
+        'headline': ['"Alfa Slab One"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Chivo Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Chivo+Mono:wght@600&amp;family=Overpass:wght@400;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-ember-red selection:text-on-ember-red">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Wood-Plank & Navigation Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-low border-b border-dark-outline-variant">
+      <div class="h-2 bg-wood-plank w-full"></div>
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#inicio" class="flex items-center gap-gutter-sm group">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBrwF1cdyTFau-5lDZeE4_XIXr39pNT0V1zwA5FqgnnBNNf9vro2PV9iUQt2hyF_D0J7vlLPFVCefnKTLKVXPwQp_ogX1MCP4H-ma55UClSWYMoelqSZZjgXgtOj-CjFjfgqLegvyBw5djeTYvYor6ZX31J0njSn-5C0O23QElbVlhC6Vzajq-DmHb4Oqtfv5prsQ7LyawEKs6r62LH281-WfQcbW5rfE5TIzXKf6B6BxDP3pLNA" alt="Logo Asadero del Valle" class="w-11 h-11 rounded-full object-cover border border-dark-outline-variant" data-stitch-original-src="214efa2c5065d65a===../../images/asadero_logo.jpg">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase tracking-wide">Asadero del Valle</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Tacos, Cortes y Más</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="#tacos" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Tacos</a>
+          <a href="#de-corte" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">De Corte</a>
+          <a href="#cortes-finos" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Cortes Finos</a>
+          <a href="#entradas" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Entradas</a>
+          <a href="#extras" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Extras</a>
+          <a href="#bebidas" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Bebidas</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="tel:6444176364" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-ember-red text-on-ember-red hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-delivery-gold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">644 417 6364</span>
+          </a>
+
+          <!-- COMPONENT: button-primary-whatsapp -->
+          <a href="https://wa.me/526442597675" target="_blank" rel="noopener noreferrer" data-component-id="button-primary-whatsapp" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-whatsapp-green text-on-whatsapp-green hover:bg-delivery-gold hover:text-on-delivery-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-delivery-gold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">644 259 7675</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio" class="flex-1">
+
+      <!-- Hero Banner: Wood Plank MENU Header + Circular Logo + Food Showcases + Delivery Callout -->
+      <section class="border-b border-dark-outline-variant bg-dark-surface-container-low">
+        <div class="bg-wood-plank py-gutter-sm px-gutter-md text-center border-b border-dark-outline-variant">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-wood-plank uppercase tracking-widest">MENU</h1>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+
+            <!-- Left Showcase Photo -->
+            <div class="lg:col-span-4 order-2 lg:order-1">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4E7j_84tLdI19baHwvLblQf1MnVXyj80MVE6JxyxsBkHV1y3953C2pLzWQNzdFPTWrsNCOdQmLolgT-VcbfIEdJxjl0F3SU-XPY_fTr3M71VLiwWcCQRTZH2bvO2XLuOhCJJgMBAINFh_Nr-P22UxzPMvpCOYobj14vns0G-Muuw1rSh80QeuRwFXzWigcrOxYxJZx4pgfdXFvaugi9_q-YO8VD-ujBVsyJRm-_KhWCT4y0_cDQB1ccND" alt="Tacos al carbón en tabla de madera con pico de gallo" class="w-full h-56 object-cover" data-stitch-original-src="8165b9c778a34567===../../images/dish_tacos_board.jpg">
+                <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Tacos de Asadero</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary tabular-nums">Desde $100</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Center Brand Seal & Delivery Banner -->
+            <div class="lg:col-span-4 order-1 lg:order-2 flex flex-col items-center text-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBrwF1cdyTFau-5lDZeE4_XIXr39pNT0V1zwA5FqgnnBNNf9vro2PV9iUQt2hyF_D0J7vlLPFVCefnKTLKVXPwQp_ogX1MCP4H-ma55UClSWYMoelqSZZjgXgtOj-CjFjfgqLegvyBw5djeTYvYor6ZX31J0njSn-5C0O23QElbVlhC6Vzajq-DmHb4Oqtfv5prsQ7LyawEKs6r62LH281-WfQcbW5rfE5TIzXKf6B6BxDP3pLNA" alt="Asadero del Valle - Tacos, Cortes y Más - 644 417 63 64" class="w-44 h-44 md:w-52 md:h-52 rounded-full object-cover border-2 border-dark-on-surface" data-stitch-original-src="214efa2c5065d65a===../../images/asadero_logo.jpg">
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded bg-delivery-gold text-on-delivery-gold uppercase">
+                  Servicio a Domicilio
+                </span>
+                <p data-design-text-token="headline-sm" class="font-title text-headline-sm text-dark-on-surface tabular-nums">
+                  644 417 6364 · De 6 a 11 PM
+                </p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Pedidos directos por llamada o WhatsApp al 644 259 7675
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Showcase Photo -->
+            <div class="lg:col-span-4 order-3">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCC8P8sdYQs_v8lLK3ZH3ejYV9YbgANod04xrkph8IOSPYXSYaB2gk5fQd_DQ6WYNuhslMkQ1zGapPUA42OLfFkw95H09XPG1MNV3QKSAIZGll0Ho8zOYjdBTcNrCDEbbL13SmKca5uhZKvMfNgoa2qv0dJ4xhkyzYJmAmcOQSVwk6G04ALO-E5xi_U7zSLl5ecdYCj4OvI4fPHkwq3cB4jSrU0tjTlZjn7W35rR2QRoEI2uCdwec5P87IyUQ" alt="Cortes finos al carbón en sartén de hierro" class="w-full h-56 object-cover" data-stitch-original-src="9c8fb8c12fc51a14===../../images/dish_cortes_finos.jpg">
+                <div class="px-gutter-md py-gutter-sm flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Cortes Finos y Rib Eye</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-dark-secondary tabular-nums">Desde $130</span>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Category Filter Bar -->
+      <section class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg pt-gutter-xl pb-gutter-md">
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Filtrar categorías del menú" class="flex flex-wrap items-center gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
+            <button role="tab" id="filter-all" aria-selected="true" data-filter="all" class="menu-filter-tab px-gutter-md py-gutter-xs rounded-full bg-ember-red text-on-ember-red transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Todo el Menú</span>
+            </button>
+            <button role="tab" id="filter-tacos" aria-selected="false" data-filter="tacos-extras" class="menu-filter-tab px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Tacos, Extras y Postres</span>
+            </button>
+            <button role="tab" id="filter-cortes" aria-selected="false" data-filter="cortes" class="menu-filter-tab px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">De Corte, Costillas y Cortes Finos</span>
+            </button>
+            <button role="tab" id="filter-entradas" aria-selected="false" data-filter="entradas" class="menu-filter-tab px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Entradas y Queso Fundido</span>
+            </button>
+            <button role="tab" id="filter-bebidas" aria-selected="false" data-filter="bebidas" class="menu-filter-tab px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Bebidas</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Menu Sections -->
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-section">
+
+        <!-- SECTION 1: TACOS, PLATILLO DE LOS DIOSES, EXTRAS & POSTRES -->
+        <section id="tacos" data-category="tacos-extras" class="menu-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">TACOS</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Al Carbón</span>
+              </div>
+              <ul class="divide-y divide-dark-outline-variant">
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Tacos</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$105</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Carne con Verdura</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$150</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Lorenza</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$110</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Caramelo</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$110</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Quesadilla</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$140</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Torito</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$125</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papa preparada</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$260</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Gordita</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$190</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Chorreada</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$100</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de Pollo (Pollo de 5 tacos)</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$475</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Costra</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$170</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Nopal con Carne</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$170</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Taco Torerita de puerco (Kowi)</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$105</span>
+                </li>
+              </ul>
+
+              <!-- Highlighted Callout from Image 1 -->
+              <div class="mt-gutter-lg pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-tertiary uppercase">PLATILLO DE LOS DIOSES</span>
+                <span class="material-symbols-outlined text-title-lg text-fire-orange" aria-hidden="true">local_fire_department</span>
+              </div>
+            </div>
+
+            <!-- EXTRAS & POSTRES -->
+            <div id="extras" class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">EXTRAS</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Acompañamientos</span>
+              </div>
+              <ul class="divide-y divide-dark-outline-variant">
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Chipilones</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$40</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Dorada con queso</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$48</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Pellizcada con asientos</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$50</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Dorada con queso y frijol</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$48</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de cebolla asada</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$40</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de Nopales asados</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$73</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de calabazas asadas</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$73</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de verdura asada</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$95</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden de Guacamole</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$85</span>
+                </li>
+              </ul>
+
+              <div class="mt-gutter-xl pt-gutter-md border-t border-dark-outline-variant">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface uppercase mb-gutter-sm">POSTRES</h3>
+                <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Tapioca, Flan, ChocoFlan</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$70</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side Photography Column for Tacos & Extras -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFGBHKgX9cLjU0Hqv2gCaRG_TAbk1Z2QarcgLWpSGjjlxJLIehZrYzNiRJSzceMzW7BbB4UUR3eMoMyns-JBLqARtv0ZQbOKogyGl3Vur-qd9L35wzSFPu8X1vZnd_cjz-dI23x0LcDXD7FgI9ras4nrUQ1--DXPp07HJka_y5ZvN3AlhOPBZzKVhfz45C1l7bbYmCLxIc4P6qaw8cChj8z-ATaHaP5nNlRovhtMnSfb-anbR7ctUSDVPZmRm_" alt="Lorenza, Costra y Chorreada con salsas verde y roja" class="w-full h-64 object-cover" data-stitch-original-src="ff86ecb97cf56d81===../../images/dish_lorenza_costra.jpg">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Lorenzas, Costras y Chorreadas</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Tortilla dorada al carbón, queso gratinado, carne asada y salsas de la casa.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <header>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-delivery-gold uppercase">Servicio a Domicilio</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Pide tus tacos calientes a casa</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Horario: De 6 a 11 PM</p>
+              </header>
+              <footer class="flex flex-wrap gap-gutter-sm">
+                <a href="tel:6444176364" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-ember-red text-on-ember-red font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span data-design-text-token="label-md" class="tabular-nums">644 417 6364</span>
+                </a>
+                <a href="https://wa.me/526442597675" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-whatsapp-green text-on-whatsapp-green font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-md" class="tabular-nums">644 259 7675</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION 2: DE CORTE, COSTILLAS & CORTES FINOS -->
+        <section id="de-corte" data-category="cortes" class="menu-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg order-2 lg:order-1">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCC8P8sdYQs_v8lLK3ZH3ejYV9YbgANod04xrkph8IOSPYXSYaB2gk5fQd_DQ6WYNuhslMkQ1zGapPUA42OLfFkw95H09XPG1MNV3QKSAIZGll0Ho8zOYjdBTcNrCDEbbL13SmKca5uhZKvMfNgoa2qv0dJ4xhkyzYJmAmcOQSVwk6G04ALO-E5xi_U7zSLl5ecdYCj4OvI4fPHkwq3cB4jSrU0tjTlZjn7W35rR2QRoEI2uCdwec5P87IyUQ" alt="Cortes finos Rib Eye y Cabrería al carbón" class="w-full h-72 object-cover" data-stitch-original-src="9c8fb8c12fc51a14===../../images/dish_cortes_finos.jpg">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Cortes Finos al Carbón</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Rib Eye, Cabrería y Short-Rib asados a las brasas con guarniciones tradicionales.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg order-1 lg:order-2">
+            <!-- DE CORTE -->
+            <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">DE CORTE</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Especialidades</span>
+              </div>
+              <ul class="divide-y divide-dark-outline-variant">
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Taco</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$185</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Quesadilla</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$205</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Caramelo</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$195</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Torito</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$200</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Lorenza</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$195</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Gordita</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$230</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Costra</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$205</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papa</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$360</span>
+                </li>
+                <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Nopal Corte</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$200</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- COSTILLAS & CORTES FINOS -->
+            <div id="cortes-finos" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface uppercase border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">COSTILLAS</h2>
+                <ul class="divide-y divide-dark-outline-variant">
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Rib Eye</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$130</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Cabrería</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$130</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface uppercase border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">CORTES FINOS</h2>
+                <ul class="divide-y divide-dark-outline-variant">
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Personal (490 gms.)</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$570</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">1/4 (3 personas)</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$1,300</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">1/2 (5 personas)</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$2,100</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">1/4 Costilla Short-Rib</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$1300</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Costilla Cargada</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$200</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: ENTRADAS (PANELA ASADA, ESPECIALIDADES, QUESO FUNDIDO) -->
+        <section id="entradas" data-category="entradas" class="menu-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">ENTRADAS</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Para Compartir</span>
+            </div>
+
+            <!-- Sub-group: PANELA ASADA -->
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-dark-tertiary uppercase mb-gutter-xs">PANELA ASADA</h3>
+            <ul class="divide-y divide-dark-outline-variant mb-gutter-lg">
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">1/4</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$80</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">1/2</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$160</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Orden</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$230</span>
+              </li>
+            </ul>
+
+            <!-- Main Entradas List -->
+            <ul class="divide-y divide-dark-outline-variant mb-gutter-lg">
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papada (Taco o equivalente)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$125</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Salchicha Campestre (Taco o equivalente)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$80</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Chorizo (Taco o Equivalente)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$80</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papa Preparada</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$260</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papa Sin Carne</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$150</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Papa Sal y Mantequilla</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$150</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Tuetano orden (3 piezas)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$150</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Frijoles puercos</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$58</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Frijoles Charros</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$58</span>
+              </li>
+            </ul>
+
+            <!-- Sub-group: QUESO FUNDIDO -->
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-dark-tertiary uppercase mb-gutter-xs">QUESO FUNDIDO</h3>
+            <ul class="divide-y divide-dark-outline-variant">
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Queso Fundido Natural</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$260</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Queso Fundido c/Champiñones</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$290</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Queso Fundido c/Morrón</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$290</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Queso Fundido c/Salchicha</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$290</span>
+              </li>
+              <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Queso Fundido c/Champiñon, salchicha y Morrón</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$290</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZXNwBFPutxcpK2yUIjC1rHbfi4oySX9d0AHVyZP1Bck_AtWXooXgtVvvI_etI06vImifm4let5Iwgry2Xsqz01YgdhMQp9fmXYXOmXPII0TGQAP_NdoZVWBwYSwmFWYLsy9-fAIBC2iBet1_xpPzTDeUykHsChphVGIM58YsdniJZ1Kt1MtytCJJihEoUM2WfrLlnDSwRF2GYMcRWo5a60Pm-T_eTbqbSlQLcieVvlgimwmt2XSQmUIbgKlT2In_9" alt="Orden de tuétanos asados sobre tortillas de maíz" class="w-full h-72 object-cover" data-stitch-original-src="82a150419511b04d===../../images/dish_tuetanos_entradas.jpg">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Tuétanos, Panela y Queso Fundido</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Entradas calientes directo de las brasas, ideales para abrir apetito en la mesa.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION 4: BEBIDAS -->
+        <section id="bebidas" data-category="bebidas" class="menu-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <div class="lg:col-span-8 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-sm mb-gutter-md">
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase">BEBIDAS</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary uppercase">Refrescos, Cerveza y Shots</span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+                <!-- Left Column -->
+                <ul class="divide-y divide-dark-outline-variant">
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Refrescos</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$40</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Agua de Sabor</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$40</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Agua de Sabor Litro</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$60</span>
+                  </li>
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface">Café</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$55</span>
+                  </li>
+                </ul>
+
+                <!-- Right Column -->
+                <ul class="divide-y divide-dark-outline-variant">
+                  <li class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase">CERVEZA</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">$55</span>
+                  </li>
+                  <li class="py-gutter-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Shot 2 Onzas Bacanora - Regional</span>
+                  </li>
+                  <li class="py-gutter-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Shot 2 Onzas Tequila - Don Julio 70</span>
+                  </li>
+                  <li class="py-gutter-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Shot 2 Onzas Tequila - Maestro Dobel</span>
+                  </li>
+                  <li class="py-gutter-sm">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Shot 2 Onzas Tequila - Hornitos</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-NKRXS7rNW6D2kjPUq3F4VzyrJWz8kPmijn5BwidW8B4di2kXn8j8hVbTCmnUnOzCWh7wJxPeIOFy76TeL7ax7Hp_5mE_GnyXbBFTb74YiVGQomeGju1JCL4y3CnJcoMc-wSt2t-ROEhQ5PwynM8RpVaio3wi2KUf03WDnLZZRU-ScDU5LdrhoXqN0quXQNiVJ3GS44hUO05Z_UOw0nN5bvIy6tUA74Bzde1vj7wfONs1A2Cjq9Dk-jnryGS1aXc" alt="Cervezas frías y bebidas en Asadero del Valle" class="w-full h-56 object-cover" data-stitch-original-src="1102b9b6b4d3c11d===../../images/dish_bebidas_cervezas.jpg">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Cerveza Fría y Destilados</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Acompaña tus cortes con cerveza bien fría, aguas frescas de sabor o shots de Bacanora y Tequila.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer: Servicio a Domicilio Banner & Wood Plank Finish -->
+    <footer id="contacto" class="bg-dark-surface-container-low border-t border-dark-outline-variant mt-section">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBrwF1cdyTFau-5lDZeE4_XIXr39pNT0V1zwA5FqgnnBNNf9vro2PV9iUQt2hyF_D0J7vlLPFVCefnKTLKVXPwQp_ogX1MCP4H-ma55UClSWYMoelqSZZjgXgtOj-CjFjfgqLegvyBw5djeTYvYor6ZX31J0njSn-5C0O23QElbVlhC6Vzajq-DmHb4Oqtfv5prsQ7LyawEKs6r62LH281-WfQcbW5rfE5TIzXKf6B6BxDP3pLNA" alt="Logo Asadero del Valle" class="w-16 h-16 rounded-full object-cover border border-dark-outline-variant" data-stitch-original-src="214efa2c5065d65a===../../images/asadero_logo.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded bg-delivery-gold text-on-delivery-gold uppercase w-fit">
+              Servicio a Domicilio
+            </span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+              Asadero del Valle · Tacos, Cortes y Más · Horario de 6 a 11 PM
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="tel:6444176364" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-ember-red text-on-ember-red hover:bg-dark-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">644 417 6364</span>
+          </a>
+
+          <a href="https://wa.me/526442597675" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-whatsapp-green text-on-whatsapp-green hover:bg-delivery-gold hover:text-on-delivery-gold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">644 259 7675</span>
+          </a>
+        </div>
+      </div>
+      <div class="h-3 bg-wood-plank w-full"></div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.menu-filter-tab');
+      const sections = document.querySelectorAll('.menu-section');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-filter');
+
+          tabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              t.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant');
+              t.classList.add('bg-ember-red', 'text-on-ember-red');
+            } else {
+              t.classList.remove('bg-ember-red', 'text-on-ember-red');
+              t.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant');
+            }
+          });
+
+          sections.forEach((sec) => {
+            if (filter === 'all' || sec.getAttribute('data-category') === filter) {
+              sec.removeAttribute('hidden');
+            } else {
+              sec.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

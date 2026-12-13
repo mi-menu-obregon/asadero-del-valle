@@ -1,0 +1,8 @@
+{
+  "name": "Asadero del Valle — Menú Digital",
+  "description": "Menú digital interactivo de Asadero del Valle: tacos al carbón, cortes finos, entradas, bebidas y pedidos a domicilio por WhatsApp o llamada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

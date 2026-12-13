@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-ember-red: #B91C1C;
+  --color-on-ember-red: #FFFFFF;
+  --color-fire-orange: #E86A17;
+  --color-on-fire-orange: #14110F;
+  --color-delivery-gold: #EAB308;
+  --color-on-delivery-gold: #1A1600;
+  --color-whatsapp-green: #2E8B3D;
+  --color-on-whatsapp-green: #0D0D0D;
+  --color-wood-plank: #7A6450;
+  --color-on-wood-plank: #FFFFFF;
+
+  --color-dark-primary: #DD3831;
+  --color-dark-on-primary: #060606;
+  --color-dark-primary-container: #690005;
+  --color-dark-on-primary-container: #FFDAD6;
+  --color-dark-secondary: #FF8D4D;
+  --color-dark-on-secondary: #341100;
+  --color-dark-tertiary: #F7BE1D;
+  --color-dark-on-tertiary: #251A00;
+  --color-dark-surface: #000000;
+  --color-dark-surface-container-low: #1A1C1D;
+  --color-dark-surface-container: #222426;
+  --color-dark-surface-container-high: #2F3132;
+  --color-dark-on-surface: #F1F1F1;
+  --color-dark-on-surface-variant: #C6C6C7;
+  --color-dark-outline: #767778;
+  --color-dark-outline-variant: #454748;
+  --color-dark-error: #FF5449;
+  --color-dark-on-error: #410002;
+
+  --font-display: "Alfa Slab One", serif;
+  --font-headline: "Alfa Slab One", serif;
+  --font-title: "Overpass", sans-serif;
+  --font-body: "Overpass", sans-serif;
+  --font-label: "Overpass", sans-serif;
+  --font-mono: "Chivo Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    background-color: #000000;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.wood-grain-bar {
+  background-color: #7A6450;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(20, 12, 6, 0.09) 0px,
+      rgba(20, 12, 6, 0.09) 2px,
+      transparent 2px,
+      transparent 28px
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.06) 0%,
+      rgba(0, 0, 0, 0.14) 100%
+    );
+}
